@@ -1,2 +1,2 @@
 # Can_destroy
-https://soregashi-can-destroy.netlify.app/
+https://soregashi1114.netlify.app/
